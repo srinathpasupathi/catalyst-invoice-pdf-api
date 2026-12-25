@@ -1,0 +1,21 @@
+{
+  "number": "INV-2026-0042",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "currency": "USD",
+  "seller": {
+    "name": "Example Studio",
+    "addressLines": ["1 Sample Street", "Exampleville"],
+    "taxId": "TEST-12345"
+  },
+  "buyer": {
+    "name": "Sample & Sons",
+    "addressLines": ["2 Placeholder Road", "Testford"]
+  },
+  "lines": [
+    { "description": "Design work, hours", "quantity": 7.5, "unitPriceMinor": 8000, "taxRatePercent": 8.25 },
+    { "description": "Printed <A3> posters", "quantity": 3, "unitPriceMinor": 1999, "taxRatePercent": 8.25 },
+    { "description": "Delivery", "quantity": 1, "unitPriceMinor": 1200, "taxRatePercent": 0 }
+  ],
+  "notes": "Thank you.\nPlease quote the invoice number when you pay."
+}

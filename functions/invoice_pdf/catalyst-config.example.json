@@ -1,0 +1,15 @@
+{
+  "deployment": {
+    "name": "invoice_pdf",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "INVOICE_API_KEY": "replace-with-a-long-random-value",
+      "STRATUS_BUCKET": "replace-with-your-bucket-name",
+      "LINK_TTL_SECONDS": "900"
+    }
+  },
+  "execution": {
+    "main": "index.js"
+  }
+}

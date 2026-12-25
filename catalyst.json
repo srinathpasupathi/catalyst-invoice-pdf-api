@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "targets": ["invoice_pdf"],
+    "source": "functions"
+  }
+}

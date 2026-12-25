@@ -1,0 +1,15 @@
+{
+  "name": "catalyst-invoice-pdf-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turn invoice JSON into a stored PDF and a time-limited link on Catalyst by Zoho.",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "devDependencies": {
+    "@zcatalyst/auth": "1.0.1",
+    "@zcatalyst/datastore": "1.0.0",
+    "@zcatalyst/smartbrowz": "1.0.0",
+    "@zcatalyst/stratus": "1.1.1"
+  }
+}
