@@ -84,10 +84,9 @@ async function connect(req, { bucketName }) {
 
     /**
      * Adds 1 and returns the new number. Overlapping calls each got a different
-     * one in live tests, so it can decide who goes on. Two warnings: this only
-     * held on tables with a unique column, which InvoiceNumber is here. And a
-     * conditional UPDATE can't replace it, because overlapping calls can all be
-     * told that they changed the row.
+     * one in live tests, so it can decide who goes on. Keep InvoiceNumber unique:
+     * the counter depends on it. And don't replace this with a conditional
+     * UPDATE, which is not a lock.
      */
     async countAttempt(id) {
       if (!/^\d{1,20}$/.test(id)) throw new Error('Refusing to query with an invalid row ID.');
