@@ -1,4 +1,4 @@
-# Invoice PDF API
+# Invoice PDF API on Catalyst by Zoho
 
 A small API that turns invoice JSON into a stored PDF and a time-limited download link, built on Catalyst by Zoho.
 
@@ -169,6 +169,15 @@ Each line net is rounded to a minor unit, with halves going up. Tax is then work
 - **Run live on 25 December 2026** in the Development environment, India data centre: creating, repeating and conflicting invoices, bad input, a missing and a wrong key, 20 overlapping requests, retries after a failure, a 200-line invoice, 13 writing systems, and a link that expired. See [RESULTS.md](RESULTS.md).
 - **Tested only locally** with 46 automated tests: dropped connections, a function that dies halfway, a failed upload, and a PDF deleted from the bucket. They run the real `@zcatalyst` packages against a fake network.
 - **Not tested:** the Production environment, other data centres, and sustained load.
+
+## Related examples
+
+- [catalyst-file-share](https://github.com/srinathpasupathi/catalyst-file-share): share files by a link with an expiry and a download limit
+- [catalyst-screenshot-api](https://github.com/srinathpasupathi/catalyst-screenshot-api): take pictures of web pages you allow
+- [catalyst-api-keys](https://github.com/srinathpasupathi/catalyst-api-keys): add API keys and rate limits to an API
+- [catalyst-audit-log](https://github.com/srinathpasupathi/catalyst-audit-log): record who did what, and notice later changes
+
+All examples, sorted by what you want to build: [catalyst-examples](https://github.com/srinathpasupathi/catalyst-examples).
 
 ## License
 
