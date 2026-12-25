@@ -43,3 +43,7 @@
 - Every value in the HTML goes through `escapeHtml`, and every value in ZCQL is checked against a pattern first.
 - Never log request headers. They hold credentials.
 - Never commit `catalyst-config.json`.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).

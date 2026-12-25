@@ -152,7 +152,7 @@ Each line net is rounded to a minor unit, with halves going up. Tax is then work
 - **If the first attempt fails halfway, the number stays taken.** Send the same invoice again to finish it. If the function was stopped before it could note the failure, you get a 202 for up to a minute first. To use the number for corrected content, delete the row in Data Store first.
 - **Anyone with the link can open the PDF until it expires.** Keep `LINK_TTL_SECONDS` short. Stratus [allows 30 seconds to 7 days](https://docs.catalyst.zoho.com/en/sdk/javascript/v1/cloudscale/stratus/download-object/).
 - **A new template doesn't change old PDFs.** An invoice that is ready is not made again unless its file is missing from the bucket.
-- **An Advanced I/O function has [30 seconds](https://docs.catalyst.zoho.com/en/serverless/help/functions/advanced-io/) to answer.** Page loading in SmartBrowz is limited to 15 of those. A PDF took about 2.5 seconds in the tests, also with 200 lines.
+- **An Advanced I/O function has [30 seconds](https://docs.catalyst.zoho.com/en/serverless/help/functions/advanced-io/) by default to answer.** Page loading in SmartBrowz is limited to 15 of those. A PDF took about 2.5 seconds in the tests, also with 200 lines.
 - **Fonts come from the machine that makes the PDF.** One test invoice showed Latin, Greek, Cyrillic, Hindi, Tamil, Bengali, Telugu, Arabic, Hebrew, Thai, Japanese, Chinese and Korean text, common currency signs and emoji without empty boxes. Nobody who reads all of these has checked them, so try one invoice in each language you need.
 - **After a deploy, the old settings can answer for a moment.** A changed `LINK_TTL_SECONDS` showed up a little later, not on the first request.
 - **The function URL is public.** The API key check in `index.js` is the only thing in front of it, and there is no rate limit.
@@ -169,6 +169,10 @@ Each line net is rounded to a minor unit, with halves going up. Tax is then work
 - **Run live on 25 December 2026** in the Development environment, India data centre: creating, repeating and conflicting invoices, bad input, a missing and a wrong key, 20 overlapping requests, retries after a failure, a 200-line invoice, 13 writing systems, and a link that expired. See [RESULTS.md](RESULTS.md).
 - **Tested only locally** with 46 automated tests: dropped connections, a function that dies halfway, a failed upload, and a PDF deleted from the bucket. They run the real `@zcatalyst` packages against a fake network.
 - **Not tested:** the Production environment, other data centres, and sustained load.
+
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
 
 ## Related examples
 
